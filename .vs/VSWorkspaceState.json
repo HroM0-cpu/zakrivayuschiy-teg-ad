@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.github",
+    "\\.github\\workflows",
+    "\\fonts",
+    "\\images",
+    "\\scripts",
+    "\\styles",
+    "\\svg"
+  ],
+  "SelectedNode": "\\fonts\\fonts.css",
+  "PreviewInSolutionExplorer": false
+}

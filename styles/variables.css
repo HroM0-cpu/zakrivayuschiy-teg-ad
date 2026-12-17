@@ -1,0 +1,15 @@
+:root {
+    --main-font: 'Inter', Arial, sans-serif;
+    --accent-font: 'PressStart2P', 'Courier New', monospace;
+    --text-weight: 400;
+    --heading-weight: 700;
+    --accent-color: #000000;
+    --surface-color: #ffffff;
+    --button-text-color: #ffffff;
+    --label-stroke: #ffffff;
+    --contour-color: #000000;
+    --animation-fill-color: #ff0000;
+    --border: 2px solid var(--accent-color, #000000);
+    --content-width: clamp(375px, 30.5164vw + 260.56px, 700px);
+    --page-background: repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px), repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px), linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+}
